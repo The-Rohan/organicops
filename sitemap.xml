@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://the-rohan.github.io/organicops/</loc>
-  </url>
-  <url>
-    <loc>https://the-rohan.github.io/organicops/privacy.html</loc>
-  </url>
+  <url><loc>https://the-rohan.github.io/organicops/</loc></url>
+  <url><loc>https://the-rohan.github.io/organicops/shopify-seo.html</loc></url>
+  <url><loc>https://the-rohan.github.io/organicops/woocommerce-seo.html</loc></url>
+  <url><loc>https://the-rohan.github.io/organicops/ecommerce-technical-seo.html</loc></url>
+  <url><loc>https://the-rohan.github.io/organicops/ecommerce-content-seo.html</loc></url>
+  <url><loc>https://the-rohan.github.io/organicops/privacy.html</loc></url>
 </urlset>
