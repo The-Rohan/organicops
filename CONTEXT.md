@@ -68,6 +68,8 @@ The visual revision replaces the large decorative hero photograph with a readabl
 
 The Acquisition.com and Holistic SEO source URLs were inaccessible because this environment's network policy blocked the domains. The framework application uses established knowledge, without claiming a fresh source review or promising rankings. Existing FormSubmit activation and live email verification remain pending.
 
+The revised site was deployed to https://the-rohan.github.io/organicops/ from gh-pages commit 8c65735. GitHub Pages run 46038157063 reported Success. Direct live browsing from this environment remains blocked by outbound network policy.
+
 ### Revision validation
 
 Seven public HTML pages passed single-H1, JSON-LD parsing, local section links, and responsive overflow checks at 360, 390, 768, and 1440 pixels. Browser checks verified package selection, mobile navigation, FAQ disclosure, required fields, and an intercepted form POST without sending an external enquiry. Static publishing validation checked unique titles, canonicals, all internal paths and fragments, asset references, the six-URL sitemap, and the preview-domain form redirect. Automated WCAG A/AA scans passed on the homepage at mobile and desktop widths and on the Shopify and privacy pages. These automated checks do not establish search rankings or live email receipt.
