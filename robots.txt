@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://organicops.com/sitemap.xml

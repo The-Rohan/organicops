@@ -1,0 +1,33 @@
+# OrganicOps
+
+A responsive static website built with HTML, CSS, and JavaScript.
+
+## Local development
+
+From this directory, run `python3 -m http.server 3000 --bind 0.0.0.0` and open the server in a browser. No build or package installation is required.
+
+## Deployment
+
+Publish `index.html`, `styles.css`, `app.js`, `privacy.html`, `thank-you.html`, `robots.txt`, `sitemap.xml`, and the `assets` directory to a static host with HTTPS. Keep project notes and context files outside the published directory.
+
+The configured domain is `https://organicops.com`. If using another domain, update the canonical and social URLs in index.html, the form `_next` field, robots.txt, and sitemap.xml.
+
+## Enquiry delivery
+
+The HTML form posts directly to FormSubmit for delivery to `hello@organicops.com`. Before launch, ensure that inbox exists, submit a real enquiry on the hosted domain, complete FormSubmit’s recipient activation, and verify receipt and the thank-you redirect. Actual delivery requires that activation. The direct email links provide another contact route. No email credentials are stored in the website.
+
+## Content
+
+Portfolio cards are illustrative sector examples with public photography. Replace their images and the project entries in app.js with approved client work. Review pricing, scope, business details, and the privacy policy before public launch. The copy makes no performance guarantees. The logo is a typographic concept.
+
+Public image source URLs and attribution are recorded in assets/SOURCES.md. Typography uses DM Sans and Instrument Serif served locally with system fallbacks.
+
+## GitHub Pages preview
+
+Build a clean publishing directory with the correct URLs for the repository site.
+
+```sh
+python3 scripts/build_site.py --output /tmp/organicops-pages --url https://the-rohan.github.io/organicops
+```
+
+The output directory must be new. Publish its contents to the `gh-pages` branch and configure GitHub Pages to deploy from that branch’s root. Source notes and context are excluded from the published website. The production source continues to target organicops.com.
