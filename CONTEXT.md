@@ -50,6 +50,12 @@ Implemented interactions include mobile navigation, pricing buttons that select 
 
 Live email receipt remains dependent on FormSubmit recipient activation and a hosted-domain test. Domain ownership, live deployment, approved client work, and business policy review remain pending. Browser validation passed at 390, 768, and 1440 pixels with no horizontal overflow or JavaScript errors. Verified image loading, section links, mobile navigation, package selection, dialog dismissal, FAQ expansion, required form fields, an intercepted POST, and static page responses. Live delivery remains unverified. Browser validation uses intercepted form requests to avoid sending test enquiries externally.
 
+## GitHub Pages deployment
+
+The user authorized deployment on 27 November 2026. Source code was pushed to The-Rohan/organicops main, and the clean website output was pushed to gh-pages. GitHub Pages run 46036264734 reported Success and returned https://the-rohan.github.io/organicops/ as the deployed URL. The published artifact rewrites the canonical URL, sitemap, and FormSubmit thank-you redirect for this repository path. Project context and notes are excluded from the published site.
+
+The build command is documented in README.md and implemented in scripts/build_site.py. Direct live HTTP validation from this cloud instance was blocked by its outbound network policy. GitHub's deployment status was verified through the public Actions page. FormSubmit recipient activation and live email receipt remain unverified.
+
 ## Original attachment
 
 The complete text of `Pasted text.txt` follows, including both drafts, their code, and the conversation footer.
