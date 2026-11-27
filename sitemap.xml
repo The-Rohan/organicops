@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://organicops.com/</loc>
-  </url>
-  <url>
-    <loc>https://organicops.com/privacy.html</loc>
-  </url>
+  <url><loc>https://organicops.com/</loc></url>
+  <url><loc>https://organicops.com/shopify-seo.html</loc></url>
+  <url><loc>https://organicops.com/woocommerce-seo.html</loc></url>
+  <url><loc>https://organicops.com/ecommerce-technical-seo.html</loc></url>
+  <url><loc>https://organicops.com/ecommerce-content-seo.html</loc></url>
+  <url><loc>https://organicops.com/privacy.html</loc></url>
 </urlset>

@@ -8,7 +8,7 @@ From this directory, run `python3 -m http.server 3000 --bind 0.0.0.0` and open t
 
 ## Deployment
 
-Publish `index.html`, `styles.css`, `app.js`, `privacy.html`, `thank-you.html`, `robots.txt`, `sitemap.xml`, and the `assets` directory to a static host with HTTPS. Keep project notes and context files outside the published directory.
+Use `scripts/build_site.py` to produce a clean publishing directory containing all public pages and assets. Publish that output to a static host with HTTPS. The build excludes project notes and context files.
 
 The configured domain is `https://organicops.com`. If using another domain, update the canonical and social URLs in index.html, the form `_next` field, robots.txt, and sitemap.xml.
 
@@ -18,7 +18,7 @@ The HTML form posts directly to FormSubmit for delivery to `hello@organicops.com
 
 ## Content
 
-Portfolio cards are illustrative sector examples with public photography. Replace their images and the project entries in app.js with approved client work. Review pricing, scope, business details, and the privacy policy before public launch. The copy makes no performance guarantees. The logo is a typographic concept.
+Platform cards use illustrative public photography. Replace these images with approved portfolio photography when available. The homepage explains the agency offer and links to dedicated Shopify, WooCommerce, technical SEO, and content/on-page SEO service pages. Review pricing, scope, business details, and the privacy policy before public launch. The copy makes no performance guarantees. The logo is a typographic concept.
 
 Public image source URLs and attribution are recorded in assets/SOURCES.md. Typography uses DM Sans and Instrument Serif served locally with system fallbacks.
 

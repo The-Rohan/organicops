@@ -56,6 +56,22 @@ The user authorized deployment on 27 November 2026. Source code was pushed to Th
 
 The build command is documented in README.md and implemented in scripts/build_site.py. Direct live HTTP validation from this cloud instance was blocked by its outbound network policy. GitHub's deployment status was verified through the public Actions page. FormSubmit recipient activation and live email receipt remain unverified.
 
+## Offer, SEO, and design revision
+
+The user requested stronger offer copy using Alex Hormozi's offer principles, semantic SEO informed by Koray Tuğberk Gübür, and a tighter visual design. The updated homepage leads with “Sell the SEO. We’ll deliver it.” and defines the audience, monthly deliverables, wholesale costs, agency ownership, and the pre-onboarding scope discussion.
+
+The offer uses four value-equation considerations. The desired outcome is adding monthly eCommerce SEO delivery capacity. Confidence comes from visible deliverables, responsibilities, and scope. Onboarding uncertainty is addressed through a store brief and written agreement. Agency effort is addressed through coordinated fulfillment and white-label reporting. The copy uses existing package terms. No delivery-speed guarantee, fabricated results, artificial deadline, refund promise, or invented proof was added.
+
+SEO now follows a service hierarchy. index.html is the agency fulfillment hub. shopify-seo.html and woocommerce-seo.html explain platform-specific work. ecommerce-technical-seo.html covers crawlability, indexation, canonicalization, variants, performance, and verification. ecommerce-content-seo.html covers topic mapping, search intent, product/category distinctions, briefs, and contextual linking. Each page has direct answers, unique titles/descriptions, a canonical URL, crawlable links, and Organization/WebSite/WebPage/Service/Breadcrumb structured data where appropriate. The sitemap includes all indexable pages. The thank-you page remains noindex. Social metadata uses a local share image.
+
+The visual revision replaces the large decorative hero photograph with a readable Growth package delivery preview. It introduces consistent spacing, service rows, simplified platform cards, a clear four-step process, readable pricing, and shared navigation across service pages. The temporary photos remain illustrative.
+
+The Acquisition.com and Holistic SEO source URLs were inaccessible because this environment's network policy blocked the domains. The framework application uses established knowledge, without claiming a fresh source review or promising rankings. Existing FormSubmit activation and live email verification remain pending.
+
+### Revision validation
+
+Seven public HTML pages passed single-H1, JSON-LD parsing, local section links, and responsive overflow checks at 360, 390, 768, and 1440 pixels. Browser checks verified package selection, mobile navigation, FAQ disclosure, required fields, and an intercepted form POST without sending an external enquiry. Static publishing validation checked unique titles, canonicals, all internal paths and fragments, asset references, the six-URL sitemap, and the preview-domain form redirect. Automated WCAG A/AA scans passed on the homepage at mobile and desktop widths and on the Shopify and privacy pages. These automated checks do not establish search rankings or live email receipt.
+
 ## Original attachment
 
 The complete text of `Pasted text.txt` follows, including both drafts, their code, and the conversation footer.

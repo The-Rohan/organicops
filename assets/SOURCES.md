@@ -10,3 +10,5 @@ Images are illustrative and do not represent OrganicOps clients or results. Repl
 DM Sans and Instrument Serif are distributed under the SIL Open Font License. The corresponding license files are included alongside the font files. Source https://github.com/google/fonts.
 
 favicon.png is an original typographic mark created for this website.
+
+The social-preview.png share card is an original browser-rendered composition using the site typography and offer copy.
