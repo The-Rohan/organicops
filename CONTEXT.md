@@ -100,6 +100,8 @@ Native smooth scrolling handles in-page links, including homepage links when ser
 
 Validation passed across seven pages and six viewport widths (360, 390, 550, 768, 1024, and 1440), with no horizontal overflow or JavaScript errors. Menu controls, FAQ disclosure, package selection, form validation, intercepted POST, headings, structured data, and anchors passed. Dedicated browser checks confirmed scroll reveals, one-time playback, released animation layers, reduced-motion behavior, keyboard visibility, and no-JavaScript content. WCAG A/AA scans passed for desktop/mobile home, Shopify, and mobile privacy pages. Live email receipt still depends on FormSubmit recipient activation. Styles and scripts use a fresh version query to avoid stale assets after deployment.
 
+The editorial refinement was deployed from source commit da30592 and gh-pages commit 1536f39. GitHub Pages run 46169341854 reported Success on 28 November 2026 and published https://the-rohan.github.io/organicops/. Production validation also confirmed the versioned CSS/JS paths, local fonts, cross-page anchors, canonical URLs, sitemap, enquiry redirect, and exclusion of private notes. Direct live browsing from this environment remains subject to the previously documented outbound restriction.
+
 ## Original attachment
 
 The complete text of `Pasted text.txt` follows, including both drafts, their code, and the conversation footer.
