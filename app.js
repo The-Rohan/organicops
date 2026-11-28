@@ -95,9 +95,9 @@ const revealed = new WeakSet();
 const activeReveals = new Map();
 let revealObserver;
 const revealTargets = document.querySelectorAll(
-  ".hero-kicker, .hero h1, .hero-description, .hero-conversion, .hero-index, " +
-    ".section-heading > div, .section-heading > p, .outcome-grid article, " +
-    ".service-row, .platform-image, .platform-card-copy, .process-grid article, " +
+  ".hero h1, .hero-description, .hero-cta, .hero-gallery, " +
+    ".section-heading > div, .section-heading > p, .partnership-section > *, " +
+    ".service-card, .platform-image, .platform-card-copy, .process-grid article, " +
     ".scope-agreement, .price-card, .faq-layout > div:first-child, .faqs details, " +
     ".contact-layout > div:first-child, .service-hero > :not(.breadcrumbs), " +
     ".service-article > section, .service-article > .definition, .related-section .wrap, " +
@@ -130,6 +130,7 @@ function configureReveals() {
         revealed.add(element);
         // Never obscure the element a keyboard user has just reached.
         if (element.contains(document.activeElement)) return;
+        const restingOpacity = getComputedStyle(element).opacity;
         const animation = element.animate(
           [
             {
@@ -138,7 +139,7 @@ function configureReveals() {
               transform: "translate3d(0, 22px, 0)",
             },
             {
-              opacity: 1,
+              opacity: restingOpacity,
               filter: "blur(0px)",
               transform: "translate3d(0, 0, 0)",
             },
