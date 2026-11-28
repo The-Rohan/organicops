@@ -2,7 +2,7 @@
 
 ## Current state
 
-This file is the working brief for the OrganicOps website. It preserves the complete pasted conversation, including both website drafts and the deployment notes. The latest approved direction uses the Aaghaz reference’s dark palette, electric-lime accents, rounded navigation, and THICCCBOI typography. Earlier visual drafts are historical.
+This file is the working brief for the OrganicOps website. It preserves the complete pasted conversation, including both website drafts and the deployment notes. The current direction is an editorial refinement of the dark OrganicOps site, requested to remove the generic generated appearance. It uses open layouts, oversized THICCCBOI typography with Instrument Serif italic, a contrasting ivory services section, restrained lime, and subtle blur/fade motion. Earlier visual drafts are historical.
 
 The cloud checkout is `/workspace/organicops`. The original baseline commit `e26bbe7` contained only `LICENSE`. The website files in the transcript are reference material. The original baseline had no website implementation. See the implementation update below for the current state.
 
@@ -91,6 +91,14 @@ The dark redesign was published to https://the-rohan.github.io/organicops/ from 
 On 28 November 2026, the user uploaded logo n favicon.zip, resolving the earlier inaccessible-image blocker. The archive contains OrganicOps Lime Flow Logo.png (2172 × 724) and Neon Lime Interlocking Leaf Icon.png (1254 × 1254). Both exact originals are stored as assets/organicops-logo.png and assets/organicops-icon.png. The wordmark replaces the concept logo in the header and footer on all seven pages. CSS frames the original’s margins without changing the file. The square symbol is used for the favicon, Apple touch icon, and Organization structured data. A new asset URL avoids reusing the cached concept favicon. The archive contained image assets only.
 
 Branding verification passed on all seven production pages and at 360, 390, 768, 1024, and 1440 pixels, including image loading, accessible names, icon links, organization schema, mobile navigation, and absence of layout overflow or JavaScript errors. The published PNGs were verified byte-for-byte against the upload. Source commit 51a6fba and gh-pages commit f74f59c contain the update. GitHub Pages run 46168276071 reported Success, publishing to https://the-rohan.github.io/organicops/. The logo/favicon request is complete.
+
+## Editorial design and motion refinement
+
+On 28 November 2026, the user requested a less generic, more premium design with smooth scrolling and blur/fade animations. The homepage now leads with oversized typography and the original agency positioning. Floating mockups, pill navigation, decorative service diagrams, repeated knowledge cards, gradients, and most rounded containers were removed. Services use numbered rows on an ivory background. Platform photography uses an asymmetric layout. Process, pricing, FAQ, and enquiry sections use fine rules and open spacing. Shared service and legal pages follow the same typography and reading layout. The supplied logo and icon remain unchanged.
+
+Native smooth scrolling handles in-page links, including homepage links when served at the repository root. IntersectionObserver and the Web Animations API provide one-time 850ms blur-to-focus/fade/22px rise transitions with a maximum 195ms stagger. Completed animations release their layers. Reduced-motion preferences disable animation and smooth scrolling, including live preference changes. Keyboard focus cancels a reveal on the focused element. No custom wheel interception or external motion library is used. Content remains visible without JavaScript or unsupported motion APIs.
+
+Validation passed across seven pages and six viewport widths (360, 390, 550, 768, 1024, and 1440), with no horizontal overflow or JavaScript errors. Menu controls, FAQ disclosure, package selection, form validation, intercepted POST, headings, structured data, and anchors passed. Dedicated browser checks confirmed scroll reveals, one-time playback, released animation layers, reduced-motion behavior, keyboard visibility, and no-JavaScript content. WCAG A/AA scans passed for desktop/mobile home, Shopify, and mobile privacy pages. Live email receipt still depends on FormSubmit recipient activation. Styles and scripts use a fresh version query to avoid stale assets after deployment.
 
 ## Original attachment
 
