@@ -86,6 +86,10 @@ The dark-theme pages passed responsive checks at 360, 390, 768, and 1440 pixels,
 
 The dark redesign was published to https://the-rohan.github.io/organicops/ from source commit 82d00d5 and gh-pages commit 76bb56a. GitHub Pages run 46141041124 reported Success on 28 November 2026. Production validation passed for asset paths, cross-page fragments, canonical URLs, the six-page sitemap, the thank-you redirect, and exclusion of private project notes. The mobile homepage also passed the automated WCAG A/AA scan. Direct live HTTP checks remain blocked by the environment’s outbound network policy. Logo/favicon replacement remains pending access to the exact uploaded originals.
 
+## Supplied logo and favicon installed
+
+On 28 November 2026, the user uploaded logo n favicon.zip, resolving the earlier inaccessible-image blocker. The archive contains OrganicOps Lime Flow Logo.png (2172 × 724) and Neon Lime Interlocking Leaf Icon.png (1254 × 1254). Both exact originals are stored as assets/organicops-logo.png and assets/organicops-icon.png. The wordmark replaces the concept logo in the header and footer on all seven pages. CSS frames the original’s margins without changing the file. The square symbol is used for the favicon, Apple touch icon, and Organization structured data. A new asset URL avoids reusing the cached concept favicon. The archive contained image assets only.
+
 ## Original attachment
 
 The complete text of `Pasted text.txt` follows, including both drafts, their code, and the conversation footer.

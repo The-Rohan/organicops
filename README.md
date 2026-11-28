@@ -18,7 +18,7 @@ The HTML form posts directly to FormSubmit for delivery to `hello@organicops.com
 
 ## Content
 
-Platform cards use illustrative public photography. Replace these images with approved portfolio photography when available. The homepage explains the agency offer and links to dedicated Shopify, WooCommerce, technical SEO, and content/on-page SEO service pages. Review pricing, scope, business details, and the privacy policy before public launch. The copy makes no performance guarantees. The logo is a typographic concept.
+Platform cards use illustrative public photography. Replace these images with approved portfolio photography when available. The homepage explains the agency offer and links to dedicated Shopify, WooCommerce, technical SEO, and content/on-page SEO service pages. Review pricing, scope, business details, and the privacy policy before public launch. The copy makes no performance guarantees. The header and footer use the supplied OrganicOps wordmark. Browser and mobile bookmark icons use the supplied square symbol. Both PNG originals are preserved in assets/.
 
 Public image source URLs and attribution are recorded in assets/SOURCES.md. Typography uses locally hosted THICCCBOI, matching the user-provided design reference. Its SIL Open Font License is included in assets/THICCCBOI-OFL.txt. The current theme uses near-black surfaces and electric-lime accents.
 

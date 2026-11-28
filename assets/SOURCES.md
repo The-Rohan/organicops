@@ -9,7 +9,7 @@ Images are illustrative and do not represent OrganicOps clients or results. Repl
 
 DM Sans and Instrument Serif are distributed under the SIL Open Font License. The corresponding license files are included alongside the font files. Source https://github.com/google/fonts.
 
-favicon.png is an original typographic mark created for this website.
+organicops-logo.png and organicops-icon.png are the unmodified PNGs supplied by the user in logo n favicon.zip on 28 November 2026. The wordmark is framed with CSS to account for the source image’s margins. The symbol is used for the favicon, Apple touch icon, and organization schema. favicon.png is the retired typographic concept and is no longer referenced.
 
 The social-preview.png share card is an original browser-rendered composition using the site typography and offer copy.
 
