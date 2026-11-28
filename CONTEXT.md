@@ -84,6 +84,8 @@ The user also supplied a square lime symbol and an OrganicOps wordmark as inline
 
 The dark-theme pages passed responsive checks at 360, 390, 768, and 1440 pixels, one-H1 and structured-data checks, package selection, FAQ disclosure, menu controls, and intercepted form submission. Automated WCAG A/AA scans passed on the homepage, Shopify service page, and privacy page. External email delivery still requires FormSubmit activation.
 
+The dark redesign was published to https://the-rohan.github.io/organicops/ from source commit 82d00d5 and gh-pages commit 76bb56a. GitHub Pages run 46141041124 reported Success on 28 November 2026. Production validation passed for asset paths, cross-page fragments, canonical URLs, the six-page sitemap, the thank-you redirect, and exclusion of private project notes. The mobile homepage also passed the automated WCAG A/AA scan. Direct live HTTP checks remain blocked by the environment’s outbound network policy. Logo/favicon replacement remains pending access to the exact uploaded originals.
+
 ## Original attachment
 
 The complete text of `Pasted text.txt` follows, including both drafts, their code, and the conversation footer.
