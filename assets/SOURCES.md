@@ -14,3 +14,5 @@ organicops-logo.png and organicops-icon.png are the unmodified PNGs supplied by 
 The social-preview.png share card is an original browser-rendered composition using the site typography and offer copy.
 
 The current theme uses THICCCBOI font files from the user-provided reference, with confirmed permission to reproduce the design. The official license is included in THICCCBOI-OFL.txt. Font source https://github.com/wonderunit/font-thicccboi.
+
+The additional home-decor-3.jpg retail photograph comes from https://raw.githubusercontent.com/creativetimofficial/public-assets/master/soft-ui-dashboard/assets/img/home-decor-3.jpg. Hero tiles use these public retail photographs with HTML captions to illustrate service categories. They do not represent client results.

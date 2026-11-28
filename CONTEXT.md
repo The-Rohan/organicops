@@ -2,7 +2,7 @@
 
 ## Current state
 
-This file is the working brief for the OrganicOps website. It preserves the complete pasted conversation, including both website drafts and the deployment notes. The current direction is an editorial refinement of the dark OrganicOps site, requested to remove the generic generated appearance. It uses open layouts, oversized THICCCBOI typography with Instrument Serif italic, a contrasting ivory services section, restrained lime, and subtle blur/fade motion. Earlier visual drafts are historical.
+This file is the working brief for the OrganicOps website. It preserves the complete pasted conversation, including both website drafts and the deployment notes. The user rejected the editorial refinement and explicitly selected “Match the Aaghaz reference much more closely.” The current implementation follows that reference’s black/lime palette, THICCCBOI typography, capsule navigation, split photographic hero, rounded cards, and centered section headings. Serif typography and ivory surfaces are removed. Earlier visual drafts are historical.
 
 The cloud checkout is `/workspace/organicops`. The original baseline commit `e26bbe7` contained only `LICENSE`. The website files in the transcript are reference material. The original baseline had no website implementation. See the implementation update below for the current state.
 
@@ -101,6 +101,16 @@ Native smooth scrolling handles in-page links, including homepage links when ser
 Validation passed across seven pages and six viewport widths (360, 390, 550, 768, 1024, and 1440), with no horizontal overflow or JavaScript errors. Menu controls, FAQ disclosure, package selection, form validation, intercepted POST, headings, structured data, and anchors passed. Dedicated browser checks confirmed scroll reveals, one-time playback, released animation layers, reduced-motion behavior, keyboard visibility, and no-JavaScript content. WCAG A/AA scans passed for desktop/mobile home, Shopify, and mobile privacy pages. Live email receipt still depends on FormSubmit recipient activation. Styles and scripts use a fresh version query to avoid stale assets after deployment.
 
 The editorial refinement was deployed from source commit da30592 and gh-pages commit 1536f39. GitHub Pages run 46169341854 reported Success on 28 November 2026 and published https://the-rohan.github.io/organicops/. Production validation also confirmed the versioned CSS/JS paths, local fonts, cross-page anchors, canonical URLs, sitemap, enquiry redirect, and exclusion of private notes. Direct live browsing from this environment remains subject to the previously documented outbound restriction.
+
+## Closer Aaghaz reproduction after design feedback
+
+The user described the editorial design as too sloppy. Asked which direction should guide the revision, they explicitly chose “Match the Aaghaz reference much more closely.” The reference HTML and CSS were inspected again. Its measured/design values include black #000000, card #110F0F, lime #BCEF12, THICCCBOI, a 60px desktop hero heading, dark capsule navigation, white primary hero CTA, rounded photographic tiles, centered section headings, and bordered dark resource panels. These now guide the OrganicOps implementation instead of the rejected serif/ivory interpretation.
+
+The hero is a 50/50 desktop composition with agency copy at left and a cropped photographic tile wall at right. Mobile uses dimmed tile imagery behind the upper hero and clear foreground copy below. Public retail photography and service-category captions replace the reference’s course/founder content. The supplied OrganicOps logo/favicon remain unchanged. Platform cards follow the reference’s program-card proportions. Services follow its dark journal/resource panels. Process, pricing, FAQs, enquiry form, and connected pages use the same typography and rounded dark surfaces. Copy, prices, service scope, SEO pages, structured data, and enquiry routing remain specific to OrganicOps. No reference testimonials, client claims, or contact details were copied.
+
+Previously implemented smooth anchor scrolling and brief blur/fade reveals are retained, with reduced-motion support, one-time playback, keyboard focus cancellation, and visible no-JavaScript content. The gallery is not an indefinitely running marquee. Public image provenance is recorded in assets/SOURCES.md. Styles/scripts use reference-2 cache-busting URLs.
+
+Validation passed for seven pages at 360, 390, 550, 768, 1024, and 1440 pixels, menu controls, FAQ disclosure, package selection, field validation, an intercepted form POST, single headings, structured data, and internal section links. Four automated WCAG A/AA scans and the motion/reduced-motion/no-JavaScript checks passed. Live email delivery still requires FormSubmit activation and inbox verification.
 
 ## Original attachment
 
