@@ -12,3 +12,5 @@ DM Sans and Instrument Serif are distributed under the SIL Open Font License. Th
 favicon.png is an original typographic mark created for this website.
 
 The social-preview.png share card is an original browser-rendered composition using the site typography and offer copy.
+
+The current theme uses THICCCBOI font files from the user-provided reference, with confirmed permission to reproduce the design. The official license is included in THICCCBOI-OFL.txt. Font source https://github.com/wonderunit/font-thicccboi.

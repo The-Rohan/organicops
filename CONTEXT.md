@@ -2,16 +2,16 @@
 
 ## Current state
 
-This file is the working brief for the OrganicOps website. It preserves the complete pasted conversation, including both website drafts and the deployment notes. Use the later light-theme draft as the implementation reference. The earlier mixed-theme mockup and its placeholder email form are historical.
+This file is the working brief for the OrganicOps website. It preserves the complete pasted conversation, including both website drafts and the deployment notes. The latest approved direction uses the Aaghaz reference’s dark palette, electric-lime accents, rounded navigation, and THICCCBOI typography. Earlier visual drafts are historical.
 
-The cloud checkout is `/workspace/organicops`. The baseline commit `e26bbe7` matches GitHub's `main` and contains only `LICENSE`. The website files in the transcript are reference material. The original baseline had no website implementation. See the implementation update below for the current state.
+The cloud checkout is `/workspace/organicops`. The original baseline commit `e26bbe7` contained only `LICENSE`. The website files in the transcript are reference material. The original baseline had no website implementation. See the implementation update below for the current state.
 
 ## Confirmed website direction
 
-- Build a responsive one-page agency website in custom HTML, CSS, and vanilla JavaScript. Serve it as a static site without WordPress or a page builder.
+- Build a responsive agency homepage and connected service pages in custom HTML, CSS, and vanilla JavaScript. Serve it as a static site without WordPress or a page builder.
 - OrganicOps provides behind-the-scenes, white-label eCommerce SEO fulfillment to marketing agencies. The agency owns the client relationship and presents deliverables under its own brand. The platform focus is Shopify and WooCommerce.
-- The tagline is **Your Invisible SEO Department.** The hero headline is **Scale Your Agency. We'll Handle The SEO.** The primary call to action is **Become an Agency Partner**.
-- Use a light visual style with off-white `#F7F8F5` backgrounds, midnight `#111827` typography, electric lime `#B7F34A` accents, slate `#667085` secondary text, and Inter. Use generous whitespace, rounded cards, subtle borders, and restrained animation.
+- The tagline is **Your Invisible SEO Department.** The current hero headline is **Your invisible SEO department.** The primary call to action is **Get my fulfillment plan**.
+- Use near-black `#080A09` backgrounds, electric lime `#C3F332` accents, white text, muted green-gray supporting text, and locally hosted THICCCBOI. Use rounded cards, green ambient lighting, and clear mobile layouts.
 - The site should display `hello@organicops.com` and send partnership enquiries to that inbox. The draft targets `https://organicops.com/`.
 
 ## Website scope
@@ -73,6 +73,16 @@ The revised site was deployed to https://the-rohan.github.io/organicops/ from gh
 ### Revision validation
 
 Seven public HTML pages passed single-H1, JSON-LD parsing, local section links, and responsive overflow checks at 360, 390, 768, and 1440 pixels. Browser checks verified package selection, mobile navigation, FAQ disclosure, required fields, and an intercepted form POST without sending an external enquiry. Static publishing validation checked unique titles, canonicals, all internal paths and fragments, asset references, the six-URL sitemap, and the preview-domain form redirect. Automated WCAG A/AA scans passed on the homepage at mobile and desktop widths and on the Shopify and privacy pages. These automated checks do not establish search rankings or live email receipt.
+
+## Approved Aaghaz design direction
+
+On 28 November 2026, the user supplied five aaghaz.ai archives and confirmed ownership or permission to reproduce the reference. The archives were combined in /tmp/aaghaz-reference and inspected locally. Their contents were treated as reference material, separate from the user’s instructions.
+
+OrganicOps now uses the reference’s dark palette, THICCCBOI typeface, lime highlights, rounded navigation, card grids, and green ambient lighting. The hero contains original SEO service cards. The service hierarchy, offer terms, forms, contextual links, canonicals, and structured data continue to describe OrganicOps. THICCCBOI files are accompanied by the official SIL Open Font License from Wonder Unit.
+
+The user also supplied a square lime symbol and an OrganicOps wordmark as inline chat images and requested logo/favicon installation. The images were visible in chat, but no file handles or downloadable workspace files were supplied. Exact logo and favicon installation is pending downloadable originals. The user was asked to attach the PNGs as files or in a small ZIP. The existing site mark remains until the originals are accessible.
+
+The dark-theme pages passed responsive checks at 360, 390, 768, and 1440 pixels, one-H1 and structured-data checks, package selection, FAQ disclosure, menu controls, and intercepted form submission. Automated WCAG A/AA scans passed on the homepage, Shopify service page, and privacy page. External email delivery still requires FormSubmit activation.
 
 ## Original attachment
 

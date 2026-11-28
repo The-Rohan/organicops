@@ -44,3 +44,34 @@ window.addEventListener("pageshow", () => {
 });
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
+
+// Highlight the section currently being read on the homepage.
+const sectionLinks = Array.from(navigation?.querySelectorAll("a") || []);
+const navigationSections = sectionLinks
+  .map((link) => ({
+    link,
+    section: document.querySelector(new URL(link.href).hash),
+  }))
+  .filter((item) => item.section);
+
+function updateCurrentSection() {
+  const current = [...navigationSections]
+    .reverse()
+    .find((item) => item.section.getBoundingClientRect().top <= 150);
+  sectionLinks.forEach((link) => link.removeAttribute("aria-current"));
+  current?.link.setAttribute("aria-current", "location");
+}
+
+if (navigationSections.length) {
+  updateCurrentSection();
+  window.addEventListener("scroll", updateCurrentSection, { passive: true });
+}
+
+document.addEventListener("click", (event) => {
+  if (
+    !navigation?.contains(event.target) &&
+    !menuButton?.contains(event.target)
+  ) {
+    closeMenu();
+  }
+});
