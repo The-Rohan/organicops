@@ -112,6 +112,8 @@ Previously implemented smooth anchor scrolling and brief blur/fade reveals are r
 
 Validation passed for seven pages at 360, 390, 550, 768, 1024, and 1440 pixels, menu controls, FAQ disclosure, package selection, field validation, an intercepted form POST, single headings, structured data, and internal section links. Four automated WCAG A/AA scans and the motion/reduced-motion/no-JavaScript checks passed. Live email delivery still requires FormSubmit activation and inbox verification.
 
+Deployment confirmation was completed on 29 November 2026. The closer Aaghaz adaptation is published from source commit 5a2654e and gh-pages commit 7ea3a48. GitHub Pages run 46170817654 reported Success and returned https://the-rohan.github.io/organicops/ as its deployed URL. Production validation confirmed asset paths, cross-page anchors, canonical URLs, the sitemap, enquiry redirect, and exclusion of private notes. An additional mobile animation check verified that the gallery retains its intended dimming when the reveal finishes. Direct live browsing remains subject to the previously documented outbound restriction.
+
 ## Original attachment
 
 The complete text of `Pasted text.txt` follows, including both drafts, their code, and the conversation footer.
